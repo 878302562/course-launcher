@@ -1,10 +1,18 @@
 {
   "name": "course-launcher",
-  "version": "1.1.0",
-  "description": "晴野亚马逊运营套件的 Codex 安装入口，复用课程服务的班级授权",
+  "version": "2.0.0",
+  "description": "晴野亚马逊运营套件 · Codex 安装、迁移与更新",
   "private": true,
   "license": "UNLICENSED",
-  "bin": { "course-launcher": "launch.cjs" },
-  "files": ["launch.cjs"],
-  "engines": { "node": ">=18" }
+  "bin": {
+    "course-launcher": "launch.cjs"
+  },
+  "files": [
+    "launch.cjs",
+    "qingye.py",
+    "qingye.svg"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
 }
