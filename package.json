@@ -1,0 +1,10 @@
+{
+  "name": "course-launcher",
+  "version": "1.0.0",
+  "description": "Codex 课程插件安装入口，复用课程服务的班级授权",
+  "private": true,
+  "license": "UNLICENSED",
+  "bin": { "course-launcher": "launch.cjs" },
+  "files": ["launch.cjs"],
+  "engines": { "node": ">=18" }
+}
