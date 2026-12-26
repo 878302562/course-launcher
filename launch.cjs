@@ -8,8 +8,8 @@ const path = require('node:path');
 const fs = require('node:fs');
 const { version } = require('./package.json');
 
-const INSTALLER = 'https://course-installer.xingmingwang93.workers.dev/install.py';
-const SHA256 = '3081717c4bd060a8a69d1c01f1a5eb5aa9d8439a5d0256a6c13d0e0fbdf6d36b';
+const INSTALLER = 'https://course-installer.xingmingwang93.workers.dev/v2/install.py';
+const SHA256 = 'd689a132e65a269bead4861ef88373c0b484f69dba6f03833064de2046fcf90e';
 const SUITE = 'wohu-amazon-ops-suite';
 const MAX_SIZE = 64 * 1024;
 
@@ -89,7 +89,7 @@ async function main() {
     const bundled = '/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS';
     if (fs.existsSync(path.join(bundled, 'codex'))) process.env.PATH += path.delimiter + bundled;
   }
-  console.log('课程插件安装器 v' + version + ' · Codex');
+  console.log('晴野课程插件安装器 v' + version + ' · Codex');
   const py = detectPython();
   console.log('Python ' + py.version + ' 可用');
   const present = checkCodex(py);

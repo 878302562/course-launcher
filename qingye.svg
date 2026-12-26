@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="晴野">
+  <rect width="128" height="128" rx="32" fill="#0B392F"/>
+  <circle cx="78" cy="43" r="21" fill="#FFC555"/>
+  <path fill="#0B392F" d="M12 61 39 39Q46 33 54 40L94 73 71 92H12Z"/>
+  <path fill="#FFF6DB" d="M15 70 41 47Q46 42 52 47L75 67Q68 69 61 73L46 60 15 85Z"/>
+  <path fill="#88C69B" d="M26 91C52 91 71 58 112 59V73Q86 71 62 87 41 101 26 91Z"/>
+  <path fill="#FFF6DB" d="M50 104C71 98 86 77 111 82Q92 86 77 100 66 110 50 104Z"/>
+</svg>
